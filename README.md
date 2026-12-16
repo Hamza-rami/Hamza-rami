@@ -8,7 +8,7 @@ I’m open to **final-year PFE internships** and **junior software engineering r
 
 | Project | What I worked on |
 | --- | --- |
-| **Moqaf** | A team-built home services marketplace. I contributed Spring Boot APIs, a React admin dashboard for bookings and revenue, and real-time messaging with WebSockets and PostgreSQL. |
+| [Moqaf](https://github.com/Hamza-rami/Moqaf) | A team-built home services marketplace. I contributed Spring Boot APIs, a React admin dashboard for bookings and revenue, and real-time messaging with WebSockets and PostgreSQL. |
 | [Concurrent HTTP Server](https://github.com/Hamza-rami/webserv) | A 1337 team project in C++. I worked on server initialization and concurrent client connections using Linux epoll. |
 | [Unix Shell Implementation](https://github.com/Hamza-rami/minishell_42) | A 1337 shell project covering command execution, pipelines, redirections, and signals. |
 | [Cub3D](https://github.com/Hamza-rami/Cub3D) | A team-built ray-casting engine in C that renders a textured first-person maze. |
