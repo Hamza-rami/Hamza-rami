@@ -30,3 +30,8 @@ I build backend services and full-stack apps, and I like understanding what happ
 ## 🎓 1337 / 42 Network
 
 I learn by building projects, reviewing peers’ code and working through real implementation problems with a team.
+
+
+## 📈 GitHub activity
+
+[![GitHub stats: commits, pull requests and issues](https://github-readme-stats.vercel.app/api?username=Hamza-rami&show_icons=true&theme=vue-dark)](https://github.com/Hamza-rami#contributions)
